@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Контейнер формы */
+.login-container {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+/* Заголовок */
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Форма */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* расстояние между элементами */
+}
+
+/* Поля */
+form input[type="text"],
+form input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Чекбокс */
+form .remember {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Кнопка */
+form button {
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #45a049;
+}
+
+/* ссылка-переключатель */
+.switch-link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.switch-link a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+footer {
+   margin-top: 40px;   /* отступ сверху */
+    padding: 10px;
+    text-align: center; /* по центру */
+    border-top: 1px solid #ccc; /* разделительная линия */
+    font-size: 14px;
+    color: #555;
+}
+footer {
+    display: block;
+    width: 100%;
+    margin-top: 40px;      /* чтобы отодвинуть от таблицы */
+    text-align: center;    /* выравнивание по центру */
+    clear: both;           /* важно: сброс обтекания таблицы */
+}
